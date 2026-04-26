@@ -8,3 +8,4 @@ def run_backtest(df, start_cash=10_000):
     df["strategy_equity"] = start_cash * (1 + df["strategy_return"]).cumprod()
 
     return df
+
