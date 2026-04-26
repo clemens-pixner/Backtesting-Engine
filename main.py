@@ -1,6 +1,3 @@
-import data
-print(data.__file__)
-
 import matplotlib.pyplot as plt
 
 import data
